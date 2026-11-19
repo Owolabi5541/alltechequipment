@@ -1,5 +1,5 @@
-import React, { useState, useEffect } from 'react';
-import { ChevronRight, Award, Globe, Truck, Settings, CheckCircle, Mail, Phone } from 'lucide-react';
+import { Award, CheckCircle, ChevronRight, Globe, Mail, Phone, Settings, Truck } from 'lucide-react';
+import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 
 const AboutPage = () => {
@@ -84,8 +84,6 @@ const AboutPage = () => {
 </section>
 
 
-
-
       {/* Company Overview */}
       <section className="py-20 px-6" style={{ backgroundColor: '#f8f9fa' }}>
         <div className="max-w-6xl mx-auto">
@@ -94,8 +92,8 @@ const AboutPage = () => {
               Leading the Industry Forward
             </h2>
             <p className="text-xl leading-relaxed max-w-3xl mx-auto" style={{ color: '#6C7A89' }}>
-              AllTech has established itself as a premier international broker in heavy machinery and industrial equipment. 
-              Our commitment to excellence and global reach has made us the go-to partner for projects ranging from 
+              AllTech has established itself as a premier international broker in heavy machinery and industrial equipment.
+              Our commitment to excellence and global reach has made us the go-to partner for projects ranging from
               $100,000 to over $7 million worldwide.
             </p>
           </StaticSection>
@@ -131,7 +129,7 @@ const AboutPage = () => {
 
           <div className="grid md:grid-cols-2 gap-8">
             {expertiseItems.map((item, index) => (
-              <StaticSection 
+              <StaticSection
                 key={index}
                 id={`expertise-${index}`}
                 className="p-8 rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 bg-white border"
@@ -167,7 +165,7 @@ const AboutPage = () => {
             <StaticSection id="founder-image" className="lg:w-1/3">
               <div className="relative">
                 <div className="w-80 h-80 rounded-full mx-auto overflow-hidden shadow-2xl" style={{ border: `4px solid #D2D7D3` }}>
-                  <img src="alltech ceo.jpg" alt="Gail Waller Hunt - Founder & CEO" className="w-full h-full object-cover" />
+                  <img src="https://res.cloudinary.com/dubsdbxnf/image/upload/v1793303718/3404cd05-1240-4c88-a45f-dd88815cfcb9_wijmxg.jpg" alt="Peggy Jodi Waller - Founder & CEO" className="w-full h-full object-cover" />
                 </div>
                <div
   className="absolute -bottom-4 left-1/2 transform -translate-x-1/2 px-4 py-2 rounded-full text-white font-semibold text-sm md:text-base"
@@ -180,7 +178,7 @@ const AboutPage = () => {
             </StaticSection>
 
             <StaticSection id="founder-content" className="lg:w-2/3">
-              <h3 className="text-3xl md:text-4xl font-bold mb-6" style={{ color: '#003366' }}> Sheila Hunt Waller</h3>
+              <h3 className="text-3xl md:text-4xl font-bold mb-6" style={{ color: '#003366' }}> Peggy Jodi Waller</h3>
               <p className="text-lg leading-relaxed mb-8" style={{ color: '#6C7A89' }}>
                 I am an international broker specializing in heavy machinery and industrial equipment. Since 2016, I have handled projects ranging from $100,000 to over $7 million, sourcing and supplying construction machinery, tractors, generators, transformers, and other large-scale equipment for clients globally. I operate fully on a contract basis, delivering both locally and internationally.
               </p>
@@ -221,7 +219,7 @@ const AboutPage = () => {
 
           <div className="grid md:grid-cols-2 gap-8">
             {credentials.map((credential, index) => (
-              <StaticSection 
+              <StaticSection
                 key={index}
                 id={`credential-${index}`}
                 className="flex items-center space-x-4 p-6 rounded-lg border hover:shadow-lg transition-all duration-300"
